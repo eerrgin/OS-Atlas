@@ -70,3 +70,15 @@ Başlangıç kaynak listesi: [SOURCES.md](SOURCES.md).
 
 ---
 **OS-Atlas** · Independent educational documentation project.
+
+## Benchmark laboratuvarı
+
+OS-Atlas artık Windows, Linux ve macOS üzerinde test edilmek üzere tasarlanmış, bağımlılıksız bir Python ölçüm aracı da içerir. Sistem bilgilerini ve tekrarlanan CPU iş yükünü JSON raporuna kaydeder; disk testi yalnızca açıkça etkinleştirildiğinde geçici dosya kullanır.
+
+- [Benchmark Lab rehberi](docs/15-benchmark-lab/README.md)
+- [Aracı çalıştırma ve metodoloji](benchmarks/README.md)
+- [Python benchmark aracı](benchmarks/run_benchmarks.py)
+- [Testler](benchmarks/test_benchmarks.py)
+- [Sonuç şablonu](benchmarks/results/results-template.csv)
+
+Gerçek donanım ölçümleri henüz yayımlanmamıştır. Proje ölçülmemiş sonuçları uydurmaz ve farklı donanımların sonuçlarını doğrudan işletim sistemi puanı olarak sunmaz.
