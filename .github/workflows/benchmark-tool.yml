@@ -1,0 +1,35 @@
+name: Benchmark tool checks
+
+on:
+  push:
+    paths:
+      - "benchmarks/**"
+      - ".github/workflows/benchmark-tool.yml"
+  pull_request:
+    paths:
+      - "benchmarks/**"
+      - ".github/workflows/benchmark-tool.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python checks (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile benchmark tool
+        run: python -m py_compile benchmarks/run_benchmarks.py
+      - name: Run unit tests
+        run: python -m unittest discover -s benchmarks -p "test_*.py" -v
