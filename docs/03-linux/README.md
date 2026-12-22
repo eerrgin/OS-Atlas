@@ -29,6 +29,12 @@ Bu kısa tanımlar genel yönelimleri anlatır; her dağıtımın sürümü ve t
 
 Linux çekirdeği ile GNU kullanıcı alanı araçları aynı şey değildir. Her Linux dağıtımı aynı paketleri, varsayılan ayarları veya destek süresini sunmaz.
 
+## Mimari bilgiden uygulamaya
+
+Bu sayfa işletim sistemi mimarisinin haritasını verir. Terminal pratiği, Bash/Python/C programlama, süreç ve servis yönetimi, ağ, depolama, hata ayıklama ve güvenli işletim için **[Ergin Linux Lab — 14 modüllük uygulamalı müfredat](https://github.com/eerrgin/ergin-linux-lab/tree/main/egitim)** kullanılabilir.
+
+Çekirdek iç yapısını kaynak kod ve sürüm sabitleyerek incelemek için **[Kodların Derin Analizi — Linux](https://github.com/eerrgin/Kodlarin-Derin-Analizi/blob/main/systems/linux.md)** sayfasına geç.
+
 ## Resmî kaynaklar
 
 - https://www.kernel.org/
